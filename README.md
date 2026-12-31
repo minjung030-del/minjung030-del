@@ -9,7 +9,7 @@
 ## Featured Engineering Projects
 
 ### 1. CAN-FD 기반 분산 제어 자율주행 RC카 — Main·Sensing ECU 펌웨어 및 EKF 설계
-`2026.04 – 2026.07` · 4인 팀 (캡스톤디자인 · NRF WE-Meet 수료) · **[▶ 실차 주행 시연 영상 (YouTube)](https://www.youtube.com/watch?v=MXOgNW0Z2NE)**
+`2026.04 – 2026.07` · 4인 팀 (캡스톤디자인 · NRF WE-Meet 수료) · **[포트폴리오 PDF 보기 (23p)](portfolio/LeeMinJeong_Automotive_Embedded_SW_Portfolio.pdf)** · **[실차 주행 시연 영상 (YouTube)](https://www.youtube.com/watch?v=MXOgNW0Z2NE)**
 
 * **담당 역할**: STM32H753ZI 기반 Main·Sensing 노드 펌웨어 전체 구현, FreeRTOS 다중 주기 태스크 설계, 4-State EKF 상태추정 및 이상 복구(Watchdog/I2C) 설계
 * **주요 구현**:
